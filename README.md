@@ -1,27 +1,31 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=gowthamgosh15-png"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=gowthamgosh15-png&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-device?username=gowthamgosh15-png&mode=dark&v=2026-11-11" width="100%" alt="gowthamgosh15-png's code pet" />
-</picture></a>
+<!-- Animated Typing Header -->
+<p align="center">
+  <a href="https://github.com/gowthamgosh15-png">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Gowtham+Gosh+%F0%9F%91%8B;Cybersecurity+Enthusiast+%26+Python+Developer;Building+Secure+Tools+%26+Automation" alt="Typing SVG" />
+  </a>
+</p>
 
-<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
+<!-- Profile Views & Status Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gowthamgosh15-png&label=Profile%20Views&color=00FF9C&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity%20%26%20Python-0D1117?style=for-the-badge&logo=kalilinux&logoColor=00FF9C" alt="Focus" />
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=gowthamgosh15-png&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-about?username=gowthamgosh15-png&mode=dark&v=2026-11-11" width="100%" alt="About gowthamgosh15-png: Backend or systems engineer" />
-</picture>
+---
 
-<a href="https://github.com/gowthamgosh15-png/FocusGuard"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=gowthamgosh15-png&i=0&r=FocusGuard&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=gowthamgosh15-png&i=0&r=FocusGuard&mode=dark&v=2026-11-11" width="49%" alt="FocusGuard: " /></picture></a>
+### `whoami`
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=gowthamgosh15-png&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-stack?username=gowthamgosh15-png&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python" />
-</picture>
+```python
+class GowthamGosh:
+    def __init__(self):
+        self.username = "gowthamgosh15-png"
+        self.role = "Cybersecurity Faculty & Python Developer"
+        self.focus = [
+            "Network Security & Threat Analysis",
+            "Python Automation & Security Tooling",
+            "Backend & Systems Engineering"
+        ]
+        self.current_project = "FocusGuard"
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=gowthamgosh15-png&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-log?username=gowthamgosh15-png&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
-
-<a href="https://github.com/gowthamgosh15-png">GitHub</a>
-
-<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=gowthamgosh15-png">GitSkins</a></sub>
+    def mission(self):
+        return "Breaking things to understand them, building tools to secure them."
